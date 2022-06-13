@@ -8,5 +8,5 @@ Pre-configured epub folder structure template
 ***
 
 .\output\
-
+輸出的暫存檔
 Intermediate output files, in an epub structure
